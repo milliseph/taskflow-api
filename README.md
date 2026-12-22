@@ -15,7 +15,7 @@ npm install
 ## Scripts
 - `npm start`: run the server
 - `npm run dev`: run and restart on changes
-- `node week1/labs/fetch-todos.js`: fetch sample todos
+- `npm run fetch`: fetch sample todos
 
 ## Routes (http://localhost:3000)
 - `GET /`: welcome message
