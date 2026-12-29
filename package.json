@@ -7,7 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "fetch": "node week1/labs/fetch-todos.js"
+    "fetch": "node week1/labs/fetch-todos.js",
+    "cli": "node cli/index.js"
   },
   "repository": {
     "type": "git",
@@ -20,5 +21,8 @@
   "bugs": {
     "url": "https://github.com/milliseph/taskflow-api/issues"
   },
-  "homepage": "https://github.com/milliseph/taskflow-api#readme"
+  "homepage": "https://github.com/milliseph/taskflow-api#readme",
+  "dependencies": {
+    "nanoid": "^6.0.2"
+  }
 }
